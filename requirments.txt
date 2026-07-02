@@ -1,0 +1,9 @@
+google-analytics-data
+google-auth
+google-auth-oauthlib
+google-api-core
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
